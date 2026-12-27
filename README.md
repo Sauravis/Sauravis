@@ -46,27 +46,27 @@ Mi perfil combina el soporte y el desarrollo: conozco el trabajo diario de atend
 
 ## 🚀 Proyectos destacados
 
-### 🏖️ [iJanda](https://github.com/Sauravis/ijanda): guía turística móvil de La Janda (Cádiz)
+### 🖥️ [KERASS](https://github.com/Sauravis/kerass): monitorización y diagnóstico de equipos IT
 
-<a href="https://github.com/Sauravis/ijanda">
-  <img src="assets/ijanda.jpg" alt="Cinco pantallas reales de iJanda en Android: categorías, ficha de un lugar, portada, mapa y agenda de eventos" width="100%">
+<a href="https://github.com/Sauravis/kerass">
+  <img src="https://raw.githubusercontent.com/Sauravis/kerass/main/docs/images/panel-resumen.png" alt="Panel de KERASS con datos de demostración: resumen de equipos, incidencias abiertas, estado de los equipos y uso de recursos" width="100%">
 </a>
 
-App móvil que reúne en un solo sitio los lugares de interés de los siete municipios de la comarca: playas, senderos, monumentos, gastronomía, fiestas y alojamiento. Proyecto de portfolio de DAM, desarrollado de principio a fin.
+Sistema que recopila información de equipos Windows, detecta problemas mediante reglas de diagnóstico y centraliza los informes e incidencias en una API con un panel web de consulta.
 
-- **Funcionalidades:** registro e inicio de sesión, exploración por categorías, buscador con filtros por categoría y municipio, mapa con OpenStreetMap, agenda de eventos con calendario y favoritos guardados en la cuenta.
-- **Arquitectura:** app React Native (Expo) que consume una API REST en PHP (Slim 4) con autenticación por token y base de datos MySQL.
-- **Estado:** funcional en local, con entorno Docker reproducible, APK de Android y pruebas en un dispositivo Android real. La API no está desplegada en un servidor público.
+- **Funcionalidades:** agente de diagnóstico local, alta segura de equipos, envío de informes, detección y seguimiento de incidencias y panel web con inicio de sesión.
+- **Arquitectura:** agente en PowerShell, API en C#/.NET, PostgreSQL y panel web. La integración con LEVIAIR se ha validado con un ticket ficticio y actualmente permanece desconectada.
+- **Estado:** API y panel desplegados en el entorno de desarrollo; agente y flujos de envío probados en laboratorios aislados con datos ficticios. No está instalado para monitorizar equipos reales.
 
 <p>
-  <img src="https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black" alt="React Native">
-  <img src="https://img.shields.io/badge/Expo-1B1F23?logo=expo&logoColor=white" alt="Expo">
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
 </p>
 
-👉 **[Ver el repositorio de iJanda](https://github.com/Sauravis/ijanda)**
+👉 **[Ver el repositorio de KERASS](https://github.com/Sauravis/kerass)**
 
 ### 🎫 [LEVIAIR](https://github.com/Sauravis/leviair): plataforma web de gestión de servicios TI (ITSM)
 
@@ -90,6 +90,28 @@ Aplicación web para el soporte informático de una organización, con una vista
 </p>
 
 👉 **[Ver el repositorio de LEVIAIR](https://github.com/Sauravis/leviair)**
+
+### 🏖️ [iJanda](https://github.com/Sauravis/ijanda): guía turística móvil de La Janda (Cádiz)
+
+<a href="https://github.com/Sauravis/ijanda">
+  <img src="assets/ijanda.jpg" alt="Cinco pantallas reales de iJanda en Android: categorías, ficha de un lugar, portada, mapa y agenda de eventos" width="100%">
+</a>
+
+App móvil que reúne en un solo sitio los lugares de interés de los siete municipios de la comarca: playas, senderos, monumentos, gastronomía, fiestas y alojamiento. Proyecto de portfolio de DAM, desarrollado de principio a fin.
+
+- **Funcionalidades:** registro e inicio de sesión, exploración por categorías, buscador con filtros por categoría y municipio, mapa con OpenStreetMap, agenda de eventos con calendario y favoritos guardados en la cuenta.
+- **Arquitectura:** app React Native (Expo) que consume una API REST en PHP (Slim 4) con autenticación por token y base de datos MySQL.
+- **Estado:** funcional en local, con entorno Docker reproducible, APK de Android y pruebas en un dispositivo Android real. La API no está desplegada en un servidor público.
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-1B1F23?logo=expo&logoColor=white" alt="Expo">
+  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+</p>
+
+👉 **[Ver el repositorio de iJanda](https://github.com/Sauravis/ijanda)**
 
 ---
 
